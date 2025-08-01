@@ -1,0 +1,12 @@
+[package]
+name = "universal-connectivity"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0"
+futures = "0.3"
+libp2p = { version = "0.55", features = ["ed25519", "tcp", "quic", "noise", "yamux", "ping", "identify", "gossipsub", "kad", "tokio", "macros"] }
+prost = "0.13"
+prost-types = "0.13"
+tokio = { version = "1.45", features = ["full"] }        
